@@ -45,17 +45,23 @@ object TeamRepository {
         Team("Oklahoma Sooners", "OU", "#841617", "201", "oklahoma-sooners", logoRes = "logo_ou"),
         Team("South Carolina Gamecocks", "SC", "#73000A", "2579", "south-carolina-gamecocks", logoRes = "logo_sc"),
         Team("Tennessee Volunteers", "TENN", "#FF8200", "2633", "tennessee-volunteers", logoRes = "logo_ten"),
-        Team("Vanderbilt Commodores", "VAN", "#866D4B", "238", "vanderbilt-commodores", logoRes = "logo_van"),
-        Team("Arkansas Razorbacks", "ARK", "#9D2235", "8", "arkansas-razorbacks", logoRes = "logo_ark"),
+        Team("Kentucky Wildcats", "UK", "#0033A0", "96", "kentucky-wildcats"),
         Team("Missouri Tigers", "MIZ", "#F1B82D", "142", "missouri-tigers", logoRes = "logo_miz"),
+        Team("Arkansas Razorbacks", "ARK", "#9D2235", "8", "arkansas-razorbacks", logoRes = "logo_ark"),
+        Team("Vanderbilt Commodores", "VAN", "#866D4B", "238", "vanderbilt-commodores", logoRes = "logo_van"),
 
         // Big 10
         Team("Ohio State Buckeyes", "OSU", "#BB0000", "194", "ohio-state-buckeyes", logoRes = "logo_osu"),
+        Team("Oregon Ducks", "ORE", "#154733", "2483", "oregon-ducks", logoRes = "logo_ore"),
         Team("Michigan Wolverines", "MICH", "#00274C", "130", "michigan-wolverines", logoRes = "logo_mich"),
+        Team("Michigan State Spartans", "MSU", "#18453B", "127", "michigan-state-spartans"),
+        Team("Iowa Hawkeyes", "IOWA", "#FFCD00", "2294", "iowa-hawkeyes", logoRes = "logo_iowa"),
         Team("Illinois Fighting Illini", "ILL", "#E84A27", "356", "illinois-fighting-illini", logoRes = "logo_ill"),
         Team("Indiana Hoosiers", "IU", "#990000", "84", "indiana-hoosiers", logoRes = "logo_iu"),
-        Team("Oregon Ducks", "ORE", "#154733", "2483", "oregon-ducks", logoRes = "logo_ore"),
+        Team("Nebraska Cornhuskers", "NEB", "#E41C38", "158", "nebraska-cornhuskers"),
+        Team("Northwestern Wildcats", "NU", "#4E2A84", "77", "northwestern-wildcats")
         Team("Penn State Nittany Lions", "PSU", "#041E42", "213", "penn-state-nittany-lions", logoRes = "logo_psu"),
+        Team("Purdue Boilermakers", "PUR", "#CEB888", "2509", "purdue-boilermakers"),
         Team("UCLA Bruins", "UCLA", "#2D68C4", "26", "ucla-bruins", logoRes = "logo_ucla"),
         Team("USC Trojans", "USC", "#8C1515", "30", "usc-trojans", logoRes = "logo_usc"),
         Team("Washington Huskies", "WASH", "#4B2E83", "264", "washington-huskies", logoRes = "logo_wash"),
@@ -67,11 +73,11 @@ object TeamRepository {
         Team("Arizona Wildcats", "ARIZ", "#AB0520", "12", "arizona-wildcats", logoRes = "logo_ariz"),
         Team("Arizona State Sun Devils", "ASU", "#8C1D40", "9", "arizona-state-sun-devils", logoRes = "logo_asu"),
         Team("Colorado Buffaloes", "COL", "#CFB87C", "38", "colorado-buffaloes", logoRes = "logo_col"),
-        Team("Iowa Hawkeyes", "IOWA", "#FFCD00", "2294", "iowa-hawkeyes", logoRes = "logo_iowa"),
         Team("Iowa State Cyclones", "ISU", "#C8102E", "66", "iowa-state-cyclones", logoRes = "logo_isu"),
         Team("TCU Horned Frogs", "TCU", "#4D1979", "2628", "tcu-horned-frogs", logoRes = "logo_tcu"),
         Team("Utah Utes", "UTAH", "#BE0000", "254", "utah-utes", logoRes = "logo_utah"),
         Team("West Virginia Mountaineers", "WVU", "#EAAA00", "277", "west-virginia-mountaineers", logoRes = "logo_wvu"),
+        Team("Wake Forest Demon Deacons", "WAKE", "#9E7E38", "154", "wake-forest-demon-deacons"),
         
         // ACC
         Team("Miami Hurricanes", "MIA", "#F47321", "2390", "miami-fl-hurricanes", logoRes = "logo_mia"),
@@ -82,6 +88,18 @@ object TeamRepository {
         Team("SMU Mustangs", "SMU", "#C8102E", "2567", "southern-methodist-mustangs", logoRes = "logo_smu"),
         Team("Louisville Cardinals", "LOU", "#AD0000", "97", "louisville-cardinals", logoRes = "logo_lou"),
         Team("North Carolina Tar Heels", "UNC", "#7BAFD4", "153", "north-carolina-tar-heels", logoRes = "logo_unc"),
-        Team("California Golden Bears", "CAL", "#003262", "25", "california-golden-bears", logoRes = "logo_cal")
+        Team("California Golden Bears", "CAL", "#003262", "25", "california-golden-bears", logoRes = "logo_cal"),
+        Team("Boise State Broncos", "BSU", "#0033A0", "68", "boise-state-broncos"),
+
+        Team("Virginia Tech Hokies", "VT", "#861F41", "259", "virginia-tech-hokies"),
+        Team("Stanford Cardinal", "STAN", "#8C1515", "24", "stanford-cardinal"),
+        Team("Duke Blue Devils", "DUKE", "#003087", "150", "duke-blue-devils"),
+        Team("Boston College Eagles", "BC", "#98002E", "103", "boston-college-eagles"),
+        Team("Houston Cougars", "HOU", "#C8102E", "248", "houston-cougars"),
+        Team("Oklahoma State Cowboys", "OKST", "#FF7300", "197", "oklahoma-state-cowboys"),
+        Team("UCF Knights", "UCF", "#BA9B37", "2116", "ucf-knights"),
+        Team("Cincinnati Bearcats", "CIN", "#E00122", "2132", "cincinnati-bearcats"),
+        Team("Baylor Bears", "BAY", "#154734", "239", "baylor-bears")
+
     )
 }
