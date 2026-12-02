@@ -59,7 +59,7 @@ object TeamRepository {
         Team("Illinois Fighting Illini", "ILL", "#E84A27", "356", "illinois-fighting-illini", logoRes = "logo_ill"),
         Team("Indiana Hoosiers", "IU", "#990000", "84", "indiana-hoosiers", logoRes = "logo_iu"),
         Team("Nebraska Cornhuskers", "NEB", "#E41C38", "158", "nebraska-cornhuskers"),
-        Team("Northwestern Wildcats", "NU", "#4E2A84", "77", "northwestern-wildcats")
+        Team("Northwestern Wildcats", "NU", "#4E2A84", "77", "northwestern-wildcats"),
         Team("Penn State Nittany Lions", "PSU", "#041E42", "213", "penn-state-nittany-lions", logoRes = "logo_psu"),
         Team("Purdue Boilermakers", "PUR", "#CEB888", "2509", "purdue-boilermakers"),
         Team("UCLA Bruins", "UCLA", "#2D68C4", "26", "ucla-bruins", logoRes = "logo_ucla"),
